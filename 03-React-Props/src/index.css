@@ -1,0 +1,36 @@
+body {
+  background-color: rgb(120, 47, 47);
+}
+
+.par {
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+object-fit: cover;
+border-radius: 10px;
+}
+
+.card {
+  
+  width: 200px;
+  border: 1px solid white;
+  padding: 10px;
+  text-align: center;
+  border-radius: 20px;
+  background-color: brown;
+  color: aliceblue;
+}
+
+.card button {
+  padding: 10px 20px;
+  background-color: rgb(11, 12, 12);
+  color: rgb(246, 241, 241);
+  border: none;
+  border-radius: 7px;
+}
