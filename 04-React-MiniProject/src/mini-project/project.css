@@ -1,0 +1,115 @@
+.card {
+    width: 280px;
+    height: 195px;
+    background: #fff;
+    border-radius: 18px;
+    padding: 18px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.upper {
+    padding: 0;
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.top img {
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid #eee;
+}
+
+.check {
+    border: none;
+    background: #fcfbfb;
+    color: #020202;
+    font-size: 9px;
+    padding: 4px 7px;
+    border-radius: 10px;
+    cursor: pointer;
+    
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.company {
+    margin: 10px 0 2px;
+    font-size: 10px;
+    color: #555;
+}
+
+.company span {
+    color: #aaa;
+    margin-left: 3px;
+}
+
+.card h2 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #222;
+}
+
+.tags {
+    display: flex;
+    gap: 5px;
+    margin-top: 7px;
+}
+
+.tags span {
+    background: #f1f1f1;
+    color: #555;
+    padding: 4px 7px;
+    border-radius: 3px;
+    font-size: 8px;
+}
+
+.lower {
+    border-top: 1px solid #eee;
+    padding-top: 9px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.lower h3 {
+    margin: 0;
+    font-size: 11px;
+    color: #444;
+}
+
+.lower p {
+    margin: 2px 0 0;
+    font-size: 8px;
+    color: #aaa;
+}
+
+.apply {
+    border: none;
+    background: #111;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 9px;
+    cursor: pointer;
+}
+
+.apply:hover {
+    background: #333;
+}
