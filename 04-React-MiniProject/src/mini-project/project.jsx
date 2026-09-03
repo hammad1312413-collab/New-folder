@@ -1,41 +1,33 @@
 import React from "react";
 import "./project.css";
 
-const Project = ({
-    img,
-    company,
-    time,
-    title,
-    type,
-    type1,
-    location,
-    salary
-}) => {
+const Project = (props) => {
+
     return (
         <div className="card">
 
             <div className="upper">
 
                 <div className="top">
-                    <img src={img} alt={company} />
+                    <img src={props.img} alt={props.company} />
 
-                    
-                        <label className="check">
-                            <input type="checkbox" />
-                            save
-                        </label>
-                   
+
+                    <label className="check">
+                        <input type="checkbox" />
+                        save
+                    </label>
+
                 </div>
 
                 <p className="company">
-                    {company} <span>{time}</span>
+                    {props.company} <span>{props.time}</span>
                 </p>
 
-                <h2>{title}</h2>
+                <h2>{props.title}</h2>
 
                 <div className="tags">
-                    <span>{type}</span>
-                    <span>{type1}</span>
+                    <span>{props.type}</span>
+                    <span>{props.type1}</span>
                 </div>
 
             </div>
@@ -43,8 +35,8 @@ const Project = ({
             <div className="lower">
 
                 <div>
-                    <h3>{salary}</h3>
-                    <p>{location}</p>
+                    <h3>{props.salary}</h3>
+                    <p>{props.location}</p>
                 </div>
 
                 <button className="apply">

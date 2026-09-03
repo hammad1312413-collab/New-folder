@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.h1{
+    padding: 10px 20px;
+    margin: 30px;
+}
